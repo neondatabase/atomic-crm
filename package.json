@@ -23,7 +23,7 @@
         "date-fns": "^3.6.0",
         "dotenv": "^16.4.7",
         "faker": "5.5.3",
-        "lodash": "~4.17.5",
+        "lodash": "~4.17.23",
         "papaparse": "^5.4.1",
         "prop-types": "^15.8.1",
         "ra-data-fakerest": "^5.4.0",
